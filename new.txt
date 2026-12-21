@@ -1,0 +1,4 @@
+This is new.txt, created on the test-branch (Step 4).
+
+The file is committed on test-branch and merged into main
+through a pull request.
