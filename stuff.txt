@@ -1,3 +1,5 @@
 This is stuff.txt for the Computer Systems GitHub 101 lab.
 
 It was added from the web interface in Step 3 of the tutorial.
+
+Updated some text locally and committed it from the command line.
